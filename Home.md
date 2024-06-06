@@ -67,4 +67,4 @@ Step 4: Merge into Main
 ** git commit -m "Resolve merge conflict in auth.py"**
 
 
-We've successfully developed a new feature called "User Authentication" using Git and GitHub. By following these steps, we can efficiently collaborate with our team and contribute to the project's progress. 
+We've successfully developed a new feature called _"User Authentication"_ using Git and GitHub. By following these steps, we can efficiently collaborate with our team and contribute to the project's progress. 
