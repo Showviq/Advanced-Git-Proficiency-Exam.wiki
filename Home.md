@@ -31,7 +31,7 @@ Step 3: Update and Push Changes
 Our teammates might suggest some changes to improve the feature. Make the necessary updates to the _"auth.py"_ file.
 * Stage the changes:
 
-** git add auth.py**
+**git add auth.py**
 
 Commit with a meaningful message:
 
