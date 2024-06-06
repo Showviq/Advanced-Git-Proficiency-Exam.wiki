@@ -5,7 +5,9 @@
 Step 1: Create a New Branch
 
 * Start by creating a new branch from the main branch of your project. You can do this using the following command:
+
 **git checkout -b feature/user-authentication**
+
 This command creates a new branch named _"feature/user-authentication"_ and switches to it.
 
 Step 2: Make Changes and Commit
